@@ -1,4 +1,4 @@
-// In-memory state (no localStorage/sessionStorage used)
+
 let todos = [];
 let nextId = 1;
 
